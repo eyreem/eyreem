@@ -1,62 +1,44 @@
-![Meryem Mahamou — Full-stack developer](./banner.png)
+<p align="center">
+  <img src="./banner.png" alt="Meryem Mahamou, full-stack developer" width="100%">
+</p>
 
-I study at **1337 Benguerir (42 Network)** in Morocco. I started with C and C++. Now I build web apps with React and TypeScript. My favorite part is tracing what happens between a click and the server’s response.
+I study at **1337 Benguerir** in Morocco. I build web interfaces with **React** and **TypeScript**. I’m learning how to design databases with **PostgreSQL** and **Prisma**.
 
-**Open to full-stack internships** · [Connect on LinkedIn ↗](https://www.linkedin.com/in/meryem-mahamou-55b824372/)
+**I’m looking for a full-stack internship.**
 
-## Selected projects
+## 🔭 What I work on
 
-### [Campus room booking](https://github.com/eyreem/ft_trancedance_team)
+My team of four built **[BookIt Campus](https://github.com/eyreem/ft_trancedance_team)** for ft_transcendence. Students can book rooms and study seats. Staff can manage rooms, accounts and bookings.
 
-`React` `TypeScript` `CSS` `PostgreSQL`
-
-I built the admin pages for managing rooms, bookings and user accounts. I connected them to the API and helped design the database.
+- I built the admin pages and worked on shared components and styles.
+- I coordinated the project and helped the team plan tasks and deadlines.
+- Assia and I designed the database and worked on the booking rules.
 
 <details>
-<summary>How I made tables fit on phones</summary>
+<summary>How I made the admin tables fit on phones</summary>
 
-One long email address could push the action buttons off the screen.
+One long email address could push the Edit button off the screen. I changed our shared table styles so long text wraps and the buttons stay in view.
 
-![Example of the same table before and after text wrapping. The Edit button is now visible.](./mobile-table.svg)
-
-On small screens, I used a fixed table layout and let long text wrap inside each cell. I put the rules in our shared CSS so the fix applied to all the admin tables.
+![Before and after the change to the admin table on a phone](./mobile-table.svg)
 
 </details>
 
-### CoreServe · HTTP server
+## 🧰 Tech stack
 
-`C++98` `HTTP/1.1` `Sockets` `Linux`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-I built a web server with two teammates. I added checks for duplicate server names and changed how the server uses the `Host` header to route requests.
+## 🌱 What I am learning
 
-<details>
-<summary>How does one server choose between two sites?</summary>
+How React works · HTTP · SQL transactions · Database design
 
-Two sites can share one IP address and port. The browser names the site it wants in the `Host` header.
+## 📫 Reach me
 
-![In this example, Host is photos.example. The server selects the photos site instead of the docs site.](./host-routing.svg)
+[LinkedIn](https://www.linkedin.com/in/meryem-mahamou-55b824372/)
 
-A request can arrive in pieces. I changed the server to choose the site as soon as it has all the headers. For a file upload, the server can now load the right rules before the whole file arrives.
+## 📌 Best repositories
 
-</details>
-
-### ContainerForge · WordPress on Docker
-
-`Docker Compose` `NGINX` `WordPress` `MariaDB`
-
-I set up NGINX, WordPress and MariaDB in separate containers. I used Docker Compose to connect them on a private network.
-
-<details>
-<summary>What happens when a visitor opens a page?</summary>
-
-NGINX receives the HTTPS request and passes it to PHP-FPM, which runs WordPress. WordPress reads the page content from MariaDB.
-
-![NGINX passes a request to WordPress running on PHP-FPM. WordPress reads from MariaDB, which stores data on a volume.](./containers.svg)
-
-I used a Docker volume for the database. This keeps the data when I replace the database container.
-
-</details>
-
-## What I’m learning
-
-I’m learning how to design APIs and use AI to find test cases I might miss.
+- [BookIt Campus](https://github.com/eyreem/ft_trancedance_team) · A campus booking platform built with React, NestJS and PostgreSQL.
